@@ -1,5 +1,7 @@
 # VolksEEG: Acheiving the Promise of Open Source Medical Devices
 
+> **Project status: inactive.** VolksEEG was an active open source project for a few years, but development has stopped. The volkseeg.org website and its mailing list have been retired. Everything we built is still here: the hardware designs, images and specs in this repository, the notes on [our wiki](https://github.com/VolksEEG/VolksEEG/wiki), and the code in our [other repositories](https://github.com/VolksEEG/). You're welcome to use, fork and build on any of it. Thanks to everyone who followed along and contributed!
+
 In a nutshell...
 
 * *The VolksEEG project is creating an open-source
@@ -16,7 +18,6 @@ open-source electronic medical device (that we know of) has full regulatory clea
 VolksEEG will be the first in a line of open-source medical
 devices that will enable a quantum leap in device safety, cost reduction, and innovation.
 
-To sign up for updates about the project, head to [volkseeg.org](https://volkseeg.org).
 
 Here is a video showing the real-time display of 32 waveform channels, from a UI proof-of-concept application:
 
